@@ -26,3 +26,13 @@ order inbox, unchanged → buyer mail). Only the buyer mail's body differs. Trig
 
 ## 16 Dec
 Apply `payload-2-after-16-dec.json` (removes the campaign block, keeps the gift line without the workbook).
+
+## Lessons from 9 Dec (applied via `update_automation`)
+- `update_automation` **strips `<table>`, `<tbody>`, `<tr>`, `<td>` tags** from an email body. The branded HTML
+  (`new-body-*.html`) came out as unstyled text with white button text and pale footer text on a white background.
+  The branded layout can only be put in through the Kajabi admin editor (HTML/source view), not through the tool.
+- The live buyer email was therefore reset to a plain, table-free version: the original body plus the campaign block
+  and the gift line, as plain paragraphs. Subject: «Takk for at du kjøpte «Du er rå!» 🎉».
+- The payloads here still carry the old subject «Gratulerer!🎉» and the branded (table) body: do not send them
+  through the tool as they are.
+- The branded body also had mis-nested `<strong><em>` tags in the first version; fixed in the version sent.
