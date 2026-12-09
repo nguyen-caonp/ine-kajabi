@@ -1,0 +1,38 @@
+<style>
+#section-jul26_banner .section, #section-jul26_banner section.section { padding: 0 !important; margin: 0 !important; }
+#section-jul26_banner .sizer { padding: 0 !important; margin: 0 !important; max-width: none !important; }
+#section-jul26_banner .container { max-width: none !important; width: 100% !important; padding: 0 !important; }
+#section-jul26_banner .row { margin: 0 !important; }
+#section-jul26_banner .block-type--code, #section-jul26_banner .block-type--code > .block { padding: 0 !important; margin: 0 !important; max-width: none !important; width: 100% !important; flex: 0 0 100% !important; }
+.jul26 { background: #f6d6dc; color: #3a2a30; font-family: "Open Sans", system-ui, -apple-system, "Segoe UI", sans-serif; text-align: center; padding: 22px 16px; }
+.jul26 * { box-sizing: border-box; }
+.jul26__in { max-width: 760px; margin: 0 auto; }
+.jul26__eyebrow { font-size: 13px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #9b2c64; margin: 0 0 6px; }
+.jul26__title { font-family: "Playfair Display", Georgia, serif; font-size: clamp(22px, 3vw, 30px); line-height: 1.2; font-weight: 700; color: #3a2a30; margin: 0 0 8px; }
+.jul26__text { font-size: 16px; line-height: 1.55; margin: 0 0 14px; }
+.jul26__btn { display: inline-block; background: #9b2c64; color: #ffffff !important; text-decoration: none !important; font-weight: 700; font-size: 16px; padding: 12px 28px; border-radius: 999px; }
+.jul26__btn:hover { background: #7d2150; }
+.jul26__note { font-size: 13px; color: #5c4a52; margin: 10px 0 0; }
+</style>
+<div class="jul26" id="jul26-banner" lang="nb">
+  <div class="jul26__in">
+    <p class="jul26__eyebrow">Julekampanje · til og med 15. desember</p>
+    <p class="jul26__title">Bestill innen 15. desember og få med arbeidsbok og workshop</p>
+    <p class="jul26__text">Boka «Du er rå!» levert før jul, digital arbeidsbok (verdi 199 kr) og plass på workshopen min torsdag 14. januar kl. 19. Alt for 349 kr, og frakten sparer jeg.</p>
+    <a class="jul26__btn" href="#bestill-skjema">Bestill boka nå</a>
+    <p class="jul26__note">Etter 15. desember koster arbeidsboka 199 kr.</p>
+  </div>
+</div>
+<script>
+  (function () {
+    var b = document.getElementById('jul26-banner');
+    if (!b) return;
+    // Sikkerhetsnett: skjul banneret etter fristen (15. desember kl. 23:59, norsk tid)
+    if (Date.now() > Date.parse('2026-12-15T23:59:59+01:00')) { b.style.display = 'none'; return; }
+    var link = b.querySelector('a');
+    link.addEventListener('click', function (e) {
+      var f = document.getElementById('bestill-skjema');
+      if (f) { e.preventDefault(); f.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+    });
+  })();
+</script>

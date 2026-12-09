@@ -1,0 +1,37 @@
+{
+ "site_id": "97489",
+ "automation_id": "442007",
+ "steps": [
+  {
+   "action": {
+    "type": "contact_tag_add",
+    "resource_id": "2149841173"
+   }
+  },
+  {
+   "action": {
+    "type": "email_send",
+    "options": {
+     "subject": "Ny bokbestilling: {{first_name}} {{last_name}} ({{email}})",
+     "body": "<p>Hei&nbsp;{{first_name}},</p>\n<p>Tusen takk for at du kjøpte boka<span>&nbsp;</span><strong><em>Du er rå</em></strong>.</p>\n<p>Denne er skrevet til deg som kjenner at du vil mer – men også er lei av høye skuldre, tankekjør eller følelsen av aldri helt å lande.</p>\n<p class=\"isSelectedEnd\"><span>Du får en kort innføring i noen av de viktigste mentale verktøyene jeg bruker i arbeidet mitt med prestasjon, selvledelse og mental styrke – både personlig og profesjonelt.</span></p>\n<p class=\"isSelectedEnd\"><span>Jeg sender deg også en e-post i ny og ne når jeg har noe jeg tror kan være nyttig for deg – konkrete verktøy, refleksjoner eller invitasjoner til gratis foredrag og andre åpne arrangementer.</span></p>\n<p class=\"isSelectedEnd\"><span>Jeg lover å ikke bombardere innboksen din.</span></p>\n<p class=\"isSelectedEnd\"><span>Legg meg gjerne til som kontakt eller marker e-postene mine som ønsket, så er du sikker på at de faktisk kommer frem når jeg sender noe.</span></p>\n<p class=\"isSelectedEnd\"><span>Men aller først: Jeg håper du får mye ut av boka.</span></p>\n<p class=\"isSelectedEnd\"><span>Alle bonusressursene til boka – verktøy og øvelser – finner du samlet på ett sted her:</span><br><strong><a href=\"https://www.ineroyert.no/ressurser/bok\">Gå til bokressursene ➡️</a></strong></p>\n<p class=\"isSelectedEnd\"><span>Alt godt,</span><br><span>Ine</span></p>\n<p class=\"isSelectedEnd\"><strong><span>Ine Røyert</span></strong><br><span>Mentaltrener | Forfatter av </span><em><span>Du er rå</span></em></p>\n<p><span>Vil du ha mer mentaltrening i hverdagen?</span><br><span>Følg meg gjerne på </span><a href=\"https://www.instagram.com/ineroyert.mentaltrener/\"><span>Instagram</span></a><span> eller </span><a href=\"https://www.linkedin.com/in/ine-r%C3%B8yert-6a154280/\"><span>LinkedIn</span></a><span>.</span></p>",
+     "recipient_option": "manual",
+     "recipients": "acroyert@gmail.com",
+     "using_theme": "false",
+     "is_published": "true"
+    }
+   }
+  },
+  {
+   "action": {
+    "type": "email_send",
+    "options": {
+     "subject": "Gratulerer!🎉",
+     "body": "<table cellspacing=\"0\" cellpadding=\"0\" border=\"0\" width=\"100%\" style=\"max-width: 600px; margin: 0 auto;\">\n<tbody>\n<tr>\n<td style=\"height: 4px; font-size: 0; line-height: 0; background-color: #6b2d4e; background-image: linear-gradient(90deg, #6B2D4E, #A9877E, #C9ADA7);\">&nbsp;</td>\n</tr>\n<tr>\n<td style=\"background-color: #f5f0eb; padding: 36px 40px 20px 40px; text-align: center; border-bottom: 1px solid #E8D5CE;\" class=\"mobile-padding\"><span class=\"wordmark\" style=\"font-family: Georgia,'Times New Roman',serif; font-size: 13px; letter-spacing: 3px; text-transform: uppercase; color: #6b2d4e; font-weight: bold;\">Ine R&oslash;yert</span></td>\n</tr>\n<tr>\n<td style=\"background-color: #ffffff; padding: 40px 40px 8px 40px; font-family: -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif; color: #2c2c2c; font-size: 16px; line-height: 1.7;\" class=\"mobile-padding\">\n<p style=\"margin: 0 0 18px 0;\">Hei {{ first_name }},</p>\n<p style=\"margin: 0 0 18px 0;\">Tusen takk for at du kj&#248;pte boka <strong><em>Du er r&#229;</strong></em>.</p>\n<p style=\"margin: 0 0 18px 0;\">Denne er skrevet til deg som kjenner at du vil mer &#8211; men ogs&#229; er lei av h&#248;ye skuldre, tankekj&#248;r eller f&#248;lelsen av aldri helt &#229; lande.</p>\n<p style=\"margin: 0 0 18px 0;\">Du f&#229;r en kort innf&#248;ring i noen av de viktigste mentale verkt&#248;yene jeg bruker i arbeidet mitt med prestasjon, selvledelse og mental styrke &#8211; b&#229;de personlig og profesjonelt.</p>\n<p style=\"margin: 0 0 18px 0;\">Jeg sender deg ogs&#229; en e-post i ny og ne n&#229;r jeg har noe jeg tror kan v&#230;re nyttig for deg &#8211; konkrete verkt&#248;y, refleksjoner eller invitasjoner til gratis foredrag og andre &#229;pne arrangementer.</p>\n<p style=\"margin: 0 0 18px 0;\">Jeg lover &#229; ikke bombardere innboksen din.</p>\n<p style=\"margin: 0 0 18px 0;\">Legg meg gjerne til som kontakt eller marker e-postene mine som &#248;nsket, s&#229; er du sikker p&#229; at de faktisk kommer frem n&#229;r jeg sender noe.</p>\n<p style=\"margin: 0 0 18px 0;\">Men aller f&#248;rst: Jeg h&#229;per du f&#229;r mye ut av boka.</p>\n<p style=\"margin: 0 0 18px 0;\">Alle bonusressursene til boka &#8211; verkt&#248;y og &#248;velser &#8211; finner du samlet p&#229; ett sted her:</p>\n<table cellspacing=\"0\" cellpadding=\"0\" border=\"0\" style=\"margin: 24px auto 32px auto;\"><tbody><tr><td style=\"background-color: #6b2d4e; border-radius: 6px;\" align=\"center\"><a href=\"https://www.ineroyert.no/ressurser/bok\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"display: inline-block; padding: 15px 34px; font-family: -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif; font-size: 15px; font-weight: bold; color: #ffffff; text-decoration: none;\">G&#229; til bokressursene &#10145;&#65039;</a></td></tr></tbody></table>\n<p style=\"margin: 0 0 18px 0;\"><strong>Skal boken v&#230;re en gave? &#127873;</strong> Svar p&#229; denne e-posten og skriv hvem den skal til, og hva du vil at jeg skal skrive i hilsenen. Jeg skriver hilsenen for h&#229;nd f&#248;r boken sendes.</p><p style=\"margin: 0 0 18px 0;\">Alt godt,<br>Ine</p>\n<p style=\"margin: 0 0 28px 0; font-size: 15px; color: #555555;\"><strong>Ine R&#248;yert</strong><br>Mentaltrener | Forfatter av <em>Du er r&#229;</em></p>\n<p style=\"margin: 0 0 18px 0; font-size: 15px; color: #555555;\">Vil du ha mer mentaltrening i hverdagen?<br>F&#248;lg meg gjerne p&#229; <a href=\"https://www.instagram.com/ineroyert.mentaltrener/\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"color: #6b2d4e; text-decoration: underline;\">Instagram</a> eller <a href=\"https://www.linkedin.com/in/ine-r%C3%B8yert-6a154280/\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"color: #6b2d4e; text-decoration: underline;\">LinkedIn</a>.</p>\n</td>\n</tr>\n<tr>\n<td style=\"background-color: #6b2d4e; padding: 28px 40px; text-align: center;\" class=\"mobile-padding\">\n<p style=\"font-family: Georgia,'Times New Roman',serif; font-size: 13px; letter-spacing: 2px; text-transform: uppercase; color: #e8d5ce; margin: 0 0 8px 0;\">Ine R&oslash;yert</p>\n<p style=\"font-family: -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif; font-size: 12px; color: #c9ada7; margin: 0;\">Mentaltrener &middot; Lederutvikler &middot; Forfatter av &laquo;Du er r&aring;&raquo;</p>\n<p style=\"font-family: -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif; font-size: 12px; color: #9a7f78; margin: 14px 0 0 0;\"><a href=\"{{ unsubscribe_url }}\" style=\"color: #c9ada7; text-decoration: underline;\">Meld deg av</a></p>\n</td>\n</tr>\n<tr>\n<td style=\"height: 4px; font-size: 0; line-height: 0; background-color: #6b2d4e; background-image: linear-gradient(90deg, #C9ADA7, #A9877E, #6B2D4E);\">&nbsp;</td>\n</tr>\n</tbody>\n</table>\n",
+     "recipient_option": "contact",
+     "using_theme": "false",
+     "is_published": "true"
+    }
+   }
+  }
+ ]
+}
