@@ -1,7 +1,7 @@
 # Ine Røyert – business profile (foundation document)
 
 Client of AweSM. This repo holds work for Ine's business: email templates, automations notes, and this profile.
-Last updated: 2026-11-27. The fuller voice, audience and strategy reference is AweSM's «Ine Røyert – Copy & Strategy Guide» (15 Oct 2026) in [docs/copy-strategy-guide.md](docs/copy-strategy-guide.md) – read it before writing any copy; this file adds what changed since.
+Last updated: 2026-12-09. The fuller voice, audience and strategy reference is AweSM's «Ine Røyert – Copy & Strategy Guide» (15 Oct 2026) in [docs/copy-strategy-guide.md](docs/copy-strategy-guide.md) – read it before writing any copy; this file adds what changed since.
 
 ## Who
 - **Ine Røyert** – mentaltrener (mental trainer), lederutvikler (leadership developer), author of the book *Du er rå!*
@@ -94,6 +94,13 @@ Drafts titled «SLETT – gammel …» (2159013829, 2159013833, 2159013855) had 
 - Remove `bw26_banner` from the book page's `content_for_index` (and its CSS).
 - Send email 6; afterwards plan the Zoom link email for 14 January.
 - Record results (books sold, Treningsboka sales, live-session sign-ups) for next November.
+
+## Julekampanje «Du er rå!» (9–15 Dec 2026)
+Ine's own campaign (her brief: «Kampanje Du er rå! – e-poster», 8 Dec). Files and broadcast IDs in [book-campaign-dec26/](book-campaign-dec26/README.md).
+- **Offer:** order by 15 Dec (23:59) → signed book delivered before Christmas + digital workbook (verdi 199 kr) + seat at the live workshop Thu 14 Jan 2027 19:00 (the «Kom i gang» session) – 349 kr, shipping included. Gift: buyer replies to the email after purchase, Ine writes a personal greeting.
+- **Emails:** 8 Kajabi broadcasts (drafts, created 9 Dec), 09:00 Oslo daily 9–15 Dec plus 20:00 on 15 Dec, all to segment `BW26 – har ikke boka` 2148757311. Not scheduled until the Dag 1 test email is approved.
+- **Delivering the offer:** the workbook is only granted if automation 1764796 is published (it was unpublished on 1 Dec). It must be republished by hand in the Kajabi admin for the campaign and unpublished again on 16 Dec.
+- Book page /bok/mentaltrening is back to the standard page (no banner): it doesn't mention the workbook, workshop or deadline.
 
 ## Open issues / decisions
 - **Book buyers get a Kajabi login email** because edpay *grants* an offer. Since Black Week this email now leads to Treningsboka, so it makes sense for campaign buyers. The original fix (edpay → n8n → Form.bokkjøp, then switching automation 442007's trigger to the form) is on hold until after Black Week; revisit whether it's still wanted. Don't change the edpay webhook during a campaign.
