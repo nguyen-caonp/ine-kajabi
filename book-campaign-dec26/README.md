@@ -4,7 +4,7 @@ Source: Ine's document «Kampanje Du er rå! – e-poster (9.–15. desember)»,
 Eight Kajabi **draft** broadcasts, one per day at 09:00 Oslo time (two on 15 Dec: 09:00 and 20:00).
 HTML in this folder is the exact body used in Kajabi, built on the branded template in `../webinar-emails/` (plum #6b2d4e, cream header, Georgia wordmark). It is generated, so edit copy in Kajabi and mirror it here.
 
-**Nothing is scheduled or sent.** Scheduling happens in the Kajabi admin UI, after a test send of Dag 1 (Ine asked for that).
+**Status 9 Dec:** Dag 1 was sent at 09:00 Oslo; Dag 2 to 7b are scheduled in Kajabi. `1-dag1-ons-9des.html` is synced to the version as sent: the accident paragraph was lengthened in Kajabi (the man who helps, «Snakk om å ha englevakt»). The other seven files are unchanged drafts.
 
 ## Offer (same in every email)
 Order by 15 Dec → the book «Du er rå!» delivered before Christmas + digital workbook (value 199 kr) + a seat at the live workshop Thu 14 Jan 2027 at 19:00. All for 349 kr, shipping included. Gift: buyer replies to the email after purchase and Ine writes a personal greeting.
